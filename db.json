@@ -33,6 +33,17 @@
       "isDeleted": false,
       "createdAt": "2026-05-22T10:00:00",
       "updatedAt": "2026-05-22T10:00:00"
+    },
+    {
+      "id": 1780074696617,
+      "username": "testseller@ptit.edu.vn",
+      "password": "password123",
+      "fullName": "Xuân Sơn",
+      "email": "dochet1999n@gmail.com",
+      "phone": "0352284090",
+      "role": "CUSTOMER",
+      "status": "ACTIVE",
+      "createdAt": "2026-05-29T17:11:36.617Z"
     }
   ],
   "addresses": [
@@ -1493,8 +1504,8 @@
     {
       "userId": 2,
       "addressId": 1,
-      "status": "PENDING",
-      "paymentStatus": "UNPAID",
+      "status": "PROCESSING",
+      "paymentStatus": "PAID",
       "paymentMethod": "ONLINE",
       "couponId": null,
       "totalAmount": 47000000,
@@ -1584,12 +1595,12 @@
     {
       "orderId": 2,
       "method": "ONLINE",
-      "status": "UNPAID",
+      "status": "PAID",
       "transactionCode": null,
       "qrContent": "2 thanh toan don hang 2",
-      "paidAmount": 0,
-      "paidAt": null,
-      "confirmedBy": null,
+      "paidAmount": 47030000,
+      "paidAt": "2026-05-29T17:12:20.915Z",
+      "confirmedBy": 1,
       "createdAt": "2026-05-24T11:18:13.572Z",
       "id": 2
     }
